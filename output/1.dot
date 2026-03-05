@@ -1,0 +1,19 @@
+digraph CriticalPath {
+    rankdir=TB;
+    "event_0" [label="A_O1_end\n101"];
+    "event_1" -> "event_0" [label="30"];
+    "event_1" [label="A_O1_seg_start\n71"];
+    "event_1" [label="A_O1_seg_start\n71"];
+    "event_2" -> "event_1" [label="0"];
+    "event_2" [label="B_O2_end\n71"];
+    "event_2" [label="B_O2_end\n71"];
+    "event_3" -> "event_2" [label="40"];
+    "event_3" [label="B_O2_start\n31"];
+    "event_3" [label="B_O2_start\n31"];
+    "event_4" -> "event_3" [label="0"];
+    "event_4" [label="A_O1_seg_end\n31"];
+    "event_4" [label="A_O1_seg_end\n31"];
+    "event_5" -> "event_4" [label="30"];
+    "event_5" [label="A_O1_start\n1"];
+    "event_5" [label="A_O1_start\n1"];
+}

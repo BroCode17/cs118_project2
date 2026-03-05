@@ -1,0 +1,7 @@
+digraph CriticalPath {
+    rankdir=TB;
+    "event_0" [label="A_O1_end\n101"];
+    "event_1" -> "event_0" [label="100"];
+    "event_1" [label="A_O1_start\n1"];
+    "event_1" [label="A_O1_start\n1"];
+}

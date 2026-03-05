@@ -1,0 +1,31 @@
+digraph CriticalPath {
+    rankdir=TB;
+    "event_0" [label="A_O1_end\n100"];
+    "event_1" -> "event_0" [label="10"];
+    "event_1" [label="A_O1_seg_start\n90"];
+    "event_1" [label="A_O1_seg_start\n90"];
+    "event_2" -> "event_1" [label="0"];
+    "event_2" [label="D_O4_end\n90"];
+    "event_2" [label="D_O4_end\n90"];
+    "event_3" -> "event_2" [label="10"];
+    "event_3" [label="D_O4_seg_start\n80"];
+    "event_3" [label="D_O4_seg_start\n80"];
+    "event_4" -> "event_3" [label="0"];
+    "event_4" [label="F_O6_end\n80"];
+    "event_4" [label="F_O6_end\n80"];
+    "event_5" -> "event_4" [label="40"];
+    "event_5" [label="F_O6_start\n40"];
+    "event_5" [label="F_O6_start\n40"];
+    "event_6" -> "event_5" [label="0"];
+    "event_6" [label="D_O4_seg_end\n40"];
+    "event_6" [label="D_O4_seg_end\n40"];
+    "event_7" -> "event_6" [label="10"];
+    "event_7" [label="D_O4_start\n30"];
+    "event_7" [label="D_O4_start\n30"];
+    "event_8" -> "event_7" [label="0"];
+    "event_8" [label="A_O1_seg_end\n30"];
+    "event_8" [label="A_O1_seg_end\n30"];
+    "event_9" -> "event_8" [label="30"];
+    "event_9" [label="A_O1_start\n0"];
+    "event_9" [label="A_O1_start\n0"];
+}
